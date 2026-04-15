@@ -1,0 +1,37 @@
+project_name: l_lactate_event_reconstruction_fullchain
+
+paper_ids:
+  - P001
+  - P002
+  - P003
+  - P004
+  - P005
+  - P006
+  - P007
+  - P008
+  - P009
+  - P010
+
+chunk_filter:
+  keep_section_roles:
+    - abstract
+    - methods
+    - results
+    - results_discussion
+    - table
+    - unknown
+  min_char_len: 80
+  max_char_len: 6000
+  drop_reference_like: true
+  drop_ack_like: true
+  drop_pure_noise: true
+
+pairwise_blocking:
+  max_chunk_distance: 6
+  allow_same_chunk: true
+  allow_same_paper_only: true
+
+llm_extraction:
+  temperature: 0.0
+  max_retries: 3
+  timeout_seconds: 120

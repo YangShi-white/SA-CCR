@@ -1,0 +1,12 @@
+api_env:
+  api_key_env: OPENAI_API_KEY
+  base_url_env: OPENAI_BASE_URL
+  model_name_env: MODEL_NAME
+
+default_model:
+  fallback_model_name: gpt-5.4-mini
+
+request:
+  temperature: 0.0
+  timeout_seconds: 30
+  max_retries: 1

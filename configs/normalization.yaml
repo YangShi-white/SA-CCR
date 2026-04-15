@@ -1,0 +1,30 @@
+field_ranges:
+  temperature_c:
+    min: 20
+    max: 80
+  pH:
+    min: 3.0
+    max: 9.0
+  titer_gL:
+    min: 0
+    max: 250
+  yield_pct:
+    min: 0
+    max: 120
+  productivity_gLh:
+    min: 0
+    max: 10
+  optical_purity_pct:
+    min: 0
+    max: 100
+  time_h:
+    min: 0
+    max: 200
+
+confidence_weights:
+  avg_confidence: 0.35
+  completeness: 0.25
+  multichunk_bonus: 0.10
+  result_bonus: 0.10
+  anchor_bonus: 0.10
+  anomaly_penalty: 0.10
