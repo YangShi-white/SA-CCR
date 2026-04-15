@@ -1,0 +1,19 @@
+clustering_objective:
+  description: >
+    Greedy score-based agglomerative clustering with hard conflict constraints.
+    Positive pair scores encourage merging, while explicit conflicts prevent merging.
+
+thresholds:
+  pair_score_threshold: 0.65
+  max_link_distance: 6
+
+constraints:
+  hard_strain_conflict: true
+  hard_mode_conflict: false
+  same_chunk_multi_arm_guard: true
+
+event_filter:
+  require_result_field: true
+  require_entity_anchor: true
+  singleton_must_be_strong_complete: true
+  multifragment_allow_medium_complete: true

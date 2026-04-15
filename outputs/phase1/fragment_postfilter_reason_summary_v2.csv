@@ -1,0 +1,12 @@
+﻿postfilter_reason,count
+drop_not_event_related,2815
+keep_whitelist_bridge,2682
+drop_weak_fragment,319
+keep_anchor_plus_condition,147
+drop_empty_slots,114
+keep_condition_bridge,78
+keep_result_fragment,60
+drop_type_other,11
+drop_pretreatment_only,4
+keep_mixed_fragment,4
+drop_short_evidence,3

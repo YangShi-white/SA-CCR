@@ -1,0 +1,67 @@
+﻿paper_id,chunk_id,chunk_index,section_role,error
+P111,P111_chunk_0081,81,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""other"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.69,""strain"":"""",""substrate"":"""",""fermentation_mode"":"""",""temperature"":"""",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""$\mathbf{L}_{add}$ : external addition of L-lactate from  $C_6H_{10}FeO_6$ ;  $\mathbf{L}_{dt}$ : detected L-lactic acid,  $\mathbf{D}_{dt}$ : detected D-lactic acid,  $\mathbf{D}_{iso}$ : D-lactic acid converted from L-lactic acid during racemase process.""}]}"
+P112,P112_chunk_0002,2,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[]""}"
+P113,P113_chunk_0022,22,methods,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.88,""strain"":"""",""substrate"":""synthetic food waste"",""fermentation_mode"":"""",""temperature"":""-20\,^{\\circ}\\text{C}"",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""The food waste was disintegrated to small particles and stored at  $-20\\,^{\\circ}\\text{C}$  before use.""}]}"
+P117,P117_chunk_0046,46,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""mixed"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.84,""strain"":"""",""substrate"":"""",""fermentation_mode"":"""",""temperature"":"""",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""a hybrid setup consisting of the in situ extraction and gasstripping was demonstrated for the ABE fermentation."",""}]}"
+P122,P122_chunk_0084,84,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[]}]"
+P123,P123_chunk_0020,20,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.86,""strain"":"""",""substrate"":""grape stalks"",""fermentation_mode"":"""",""temperature"":""60 °C"",""pH"":"""",""time"":""7 h; minimum of 36 h; 2 h, twice"",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""Hemicellulose and  $\alpha$ -cellulose were extracted from 5 samples using the method introduced by Loader and colleagues [24] and modified according to [25].""},{""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.78,""strain"":"""",""substrate"":""grape stalks"",""fermentation_mode"":"""",""temperature"":""60 °C"",""pH"":"""",""time"":""7 h; minimum of 36 h; 2 h, twice"",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""in the first step, resin, fatty acids, and ethereal oils were extracted with a solution of ethanol/toluene (50:50 v/v) for 7 h; later, lignin was removed using iterative washes of an acidified sodium chlorite (7% w/v NaClO<sub>2</sub>) solution for a minimum of 36 h to obtain holocellulose.""},{""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.74,""strain"":"""",""substrate"":""grape stalks"",""fermentation_mode"":"""",""temperature"":""60 °C"",""pH"":"""",""time"":""7 h; minimum of 36 h; 2 h, twice"",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""Third, the soluble portion of holocellulose (hemicelluloses and  $\beta$ -cellulose) was removed with sodium hydroxide (5% w/v NaOH solution for 2 h at 60 °C, twice) to leave the insoluble  $\alpha$ -cellulose.""}]}"
+P126,P126_chunk_0072,72,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""mixed"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.83,""strain"":"""",""substrate"":""L-malic and L-lactic acids in wine"",""fermentation_mode"":""during fermentation"",""temperature"":"""",""pH"":"""",""time"":""After 7 days of continuous use"",""titer"":"""",""yield"":""90% of the original sensitivity"",""productivity"":""91% of the original response"",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""for the determination of L-malic and L-lactic acids in wine during fermentation"",""}]}"
+P134,P134_chunk_0053,53,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""result"",""is_event_related"":1,""is_main_study"":0,""confidence"":0.59,""strain"":"""",""substrate"":""synbiotic cream"",""fermentation_mode"":""lacto-fermentation"",""temperature"":"""",""pH"":"""",""time"":"""",""titer"":""amounts of lactic acid produced in fermented samples were less relevant than fermentation samples"",""yield"":"""",""productivity"":"""",""optical_purity"":""increased the amount of isomer L"",""inoculum"":"""",""evidence_text"":""increased the amount of isomer L"",""""}]}"
+P138,P138_chunk_0049,49,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""result"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.88,""strain"":"""",""substrate"":""a wine and a lactic drink"",""fermentation_mode"":"""",""temperature"":"""",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""determine D- and L-lactate in less than 10  $\mu$ L of a wine and a lactic drink""}]}"
+P140,P140_chunk_0017,17,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.86,""strain"":""B. coagulans and G. stearothermophilus"",""substrate"":""vine shoots"",""fermentation_mode"":""thermophilic conditions"",""temperature"":"""",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""using thermotolerant species like *B. coagulans* and *G. stearothermophilus*"",""""}]}"
+P204,P204_chunk_0025,25,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""mixed"",""is_event_related"":1,""is_main_study"":1,""confidence"":0.97,""strain"":""B. coagulans G10"",""substrate"":""MRS medium containing 180 g/L glucose•H2O"",""fermentation_mode"":""shake flask"",""temperature"":""42°C"",""pH"":"""",""time"":""48 h-fermentation"",""titer"":""~34 g/L L-lactic acid"",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":""200 µL of the mutated strains"",""evidence_text"":""The P14 strain could produce  $\sim$  34 g/L L-lactic acid in 48 h-fermentation""}]}"
+P213,P213_chunk_0003,3,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[]""}"
+P213,P213_chunk_0007,7,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[]""}"
+P215,P215_chunk_0010,10,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[]}]"
+P217,P217_chunk_0040,40,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""mixed"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.95,""strain"":""Lactobacillus plantarum"",""substrate"":""seaweeds, Ulva fasciata, Gracilaria corticata and Kappaphycus alvarezii"",""fermentation_mode"":"""",""temperature"":"""",""pH"":"""",""time"":"""",""titer"":""0.4±0.07 g (w/w), 0.66±0.03 g (w/w) and 0.66±0.03 g (w/w)"",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""utilizing seaweeds, Ulva fasciata, Gracilaria corticata and Kappaphycus alvarezii, for lactic acid production using Lactobacillus plantarum"",""""}]}"
+P223,P223_chunk_0137,137,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.89,""strain"":""L. delbrueckii"",""substrate"":"""",""fermentation_mode"":"""",""temperature"":""50 \,^{\\circ}\\text{C}"",""pH"":""between  5.5  and  6.0"",""time"":""2–6 days"",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""if *L. delbrueckii* is used, the temperature is set up to  $50 \\,^{\\circ}\\text{C}$ ; ... calcium carbonate is added in increments or at the beginning of fermentation to maintain the pH between  $5.5 \\,^{\\circ}$  and  $6.0 \\,^{\\circ}$ . The active fermentation is completed after 2–6 days""},{""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.8,""strain"":"""",""substrate"":"""",""fermentation_mode"":""reactor volumes of more than  $100 \\text{ m}^3$"",""temperature"":""higher than  $40 \\,^{\\circ}\\text{C}$"",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""Fermentation is conducted in reactor volumes of more than  $100 \\text{ m}^3$  and at a temperature higher than  $40 \\,^{\\circ}\\text{C}$ , depending on the microorganism used.""}]}"
+P232,P232_chunk_0091,91,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.84,""strain"":"""",""substrate"":""PLA/PBAT blends"",""fermentation_mode"":"""",""temperature"":"""",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""França et al. [\(2018](#page-17-21)) used 10% Babassu, a palm tree found in Brazil, with PLA/PBAT blends suitable for preparation of biodegradable mulching sheets.""}]}"
+P234,P234_chunk_0047,47,table,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""condition"",""is_event_related"":1,""is_main_study"":1,""confidence"":0.91,""strain"":""S. cerevisiae and L. thermotolerans"",""substrate"":""7 L of beer wort"",""fermentation_mode"":""main fermentation"",""temperature"":"""",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":""~log 10^8 CFU/mL"",""evidence_text"":""The main fermentation of 7 L of beer wort was carried out in each fermentation tank. The inoculated yeast population was  $\sim \\log 10^8$  CFU/mL for *S. cerevisiae* and *L. thermotolerans*""}]}"
+P237,P237_chunk_0041,41,results_discussion,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""result"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.57,""strain"":"""",""substrate"":""monomer melt"",""fermentation_mode"":"""",""temperature"":""200\,^{\\circ}\\text{C}"",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""The polymerization rate and the molecular weight of polylactide increase with raising initiator concentration"",""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.88,""strain"":"""",""substrate"":""monomer melt"",""fermentation_mode"":"""",""temperature"":""200\,^{\\circ}\\text{C}"",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""The process should not exceed a reaction temperature of 200\\,^{\\circ}\\text{C}""}]}"
+P237,P237_chunk_0047,47,results_discussion,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""condition"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.93,""strain"":"""",""substrate"":"""",""fermentation_mode"":"""",""temperature"":""195\,^{\circ}$ C"",""pH"":"""",""time"":"""",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""Increase of polydispersity with increasing polymerization time at  $195\\,^{\\circ}$ C. Initiator: 2.5 mol titanium tetrabutylate/mol monomer.""}]}"
+P245,P245_chunk_0038,38,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[{""fragment_type"":""other"",""is_event_related"":0,""is_main_study"":0,""confidence"":0.96,""strain"":"""",""substrate"":"""",""fermentation_mode"":"""",""temperature"":""55°C for 10 min"",""pH"":"""",""time"":""10 min"",""titer"":"""",""yield"":"""",""productivity"":"""",""optical_purity"":"""",""inoculum"":"""",""evidence_text"":""The internal standard solution (norvaline, 25  $\mu$ M), MassTrak<sup>TM</sup> Amino Acid Analysis (AAA) borate buffer and 6-aminoquinolyl-N-hydroxysuccinimidyl carbamate reagent were added, and sample mixture was instantly vortexed before incubation at 55°C for 10 min.""}]}"
+P245,P245_chunk_0096,96,unknown,"LLM 返回不是合法 JSON。
+原始返回：
+{""fragments"":[]}}"

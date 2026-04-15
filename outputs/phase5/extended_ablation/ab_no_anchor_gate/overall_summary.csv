@@ -1,0 +1,2 @@
+﻿scope,n_gold_events,n_pred_events,strict_precision,strict_recall,strict_f1,relaxed_precision,relaxed_recall,relaxed_f1,closure_rate,over_merge_rate,under_merge_rate
+overall,22,28,0.1333,0.25,0.1678,0.2833,0.4083,0.3086,0.4042,0.0667,0.1

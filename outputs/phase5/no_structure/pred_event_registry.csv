@@ -1,0 +1,308 @@
+﻿paper_id,pred_event_id,n_fragments,n_chunks,support_fragment_ids,support_chunk_ids,strain,substrate,fermentation_mode,temperature,pH,time,titer,yield,productivity,optical_purity,inoculum,avg_confidence,has_strain,has_substrate,has_condition_fields,has_result_fields,n_distinct_strains,keep_for_eval,keep_reason
+P001,P001_raw_cluster_001,1,1,P001_chunk_0000_frag_00,P001_chunk_0000,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_002,2,2,P001_chunk_0001_frag_00;P001_chunk_0007_frag_00,P001_chunk_0001;P001_chunk_0007,090B1 / 090B2 / 090B3,glucose,shaking flask / 25-L bioreactor,elevated temperature,,,,,,,,0.85,1,1,1,0,2,0,no_structure_drop
+P001,P001_raw_cluster_003,2,2,P001_chunk_0002_frag_00;P001_chunk_0008_frag_02,P001_chunk_0002;P001_chunk_0008,E. coli 090B3,,temperature-shifting fermentation (cells grown at 37°C and L-lactate formed at 42°C),37°C; 42°C,,,142.2 q/l,,,,,0.96,1,0,1,1,1,1,no_structure_keep
+P001,P001_raw_cluster_004,1,1,P001_chunk_0003_frag_00,P001_chunk_0003,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_005,1,1,P001_chunk_0004_frag_00,P001_chunk_0004,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_006,1,1,P001_chunk_0005_frag_00,P001_chunk_0005,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_007,1,1,P001_chunk_0006_frag_00,P001_chunk_0006,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_008,1,1,P001_chunk_0008_frag_00,P001_chunk_0008,E. coli 090B1,,,,,,,,,,,0.94,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_009,1,1,P001_chunk_0008_frag_01,P001_chunk_0008,E. coli 090B2,,,,,,,,,,,0.94,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_010,1,1,P001_chunk_0009_frag_00,P001_chunk_0009,"090B1, 090B2, 090B3",pyruvate,,,,,,,,,,0.96,1,1,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_011,1,1,P001_chunk_0010_frag_00,P001_chunk_0010,B0013-070,,,,,,,,,,,0.98,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_012,1,1,P001_chunk_0011_frag_00,P001_chunk_0011,E. coli B0013-070,,,,,,,,,,,0.95,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_013,1,1,P001_chunk_0011_frag_01,P001_chunk_0011,Bacillus coagulans,,,,,,,,,,,0.93,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_014,1,1,P001_chunk_0011_frag_02,P001_chunk_0011,Streptococcus bovis,,,,,,,,,,,0.82,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_015,1,1,P001_chunk_0012_frag_00,P001_chunk_0012,E. coli B0013-080C,,,,,,,,,,,0.95,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_016,1,1,P001_chunk_0012_frag_01,P001_chunk_0012,E. coli B0013-090B1,,,,,,,,,,,0.93,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_017,1,1,P001_chunk_0012_frag_02,P001_chunk_0012,E. coli B0013-090B2,,,,,,,,,,,0.93,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_018,1,1,P001_chunk_0012_frag_03,P001_chunk_0012,E. coli B0013-090B3,,,,,,,,,,,0.93,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_019,1,1,P001_chunk_0013_frag_00,P001_chunk_0013,,,,,,,,,,,,0.74,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_020,2,1,P001_chunk_0014_frag_00;P001_chunk_0014_frag_02,P001_chunk_0014,E. coli B0013,,,,,,,,,,,0.935,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_021,1,1,P001_chunk_0014_frag_01,P001_chunk_0014,Lactobacillus casei,,,,,,,,,,,0.89,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_022,3,1,P001_chunk_0015_frag_00;P001_chunk_0015_frag_01;P001_chunk_0015_frag_02,P001_chunk_0015,B0013-080C,,,,,,,,,,,0.9367,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_023,1,1,P001_chunk_0016_frag_00,P001_chunk_0016,,Luria-Bertani (LB) medium,shake flask,37°C,,approximately 24 h,,,,,colonies transferred from LB plates,0.92,0,1,1,0,0,0,no_structure_drop
+P001,P001_raw_cluster_024,1,1,P001_chunk_0017_frag_00,P001_chunk_0017,,,,,,,,,,,,0.98,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_025,1,1,P001_chunk_0018_frag_00,P001_chunk_0018,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_026,1,1,P001_chunk_0019_frag_00,P001_chunk_0019,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_027,1,1,P001_chunk_0020_frag_00,P001_chunk_0020,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_028,1,1,P001_chunk_0021_frag_00,P001_chunk_0021,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_029,1,1,P001_chunk_0022_frag_00,P001_chunk_0022,,,,,,,,,,,,0.95,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_030,1,1,P001_chunk_0024_frag_00,P001_chunk_0024,,,,,,,,,,,,0.9,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_031,1,1,P001_chunk_0025_frag_01,P001_chunk_0025,,5 g/l glucose,flask cultivation,37°C,,8–10 h,,,,,OD600 0.05,0.86,0,1,1,0,0,0,no_structure_drop
+P001,P001_raw_cluster_032,1,1,P001_chunk_0028_frag_00,P001_chunk_0028,,,,,,,,,,,,0.97,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_033,1,1,P001_chunk_0033_frag_00,P001_chunk_0033,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_034,1,1,P001_chunk_0034_frag_00,P001_chunk_0034,"E. coli B0013-080C (B0013-070, ldhA::dif)",,,,,,,,,,,0.96,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_035,1,1,P001_chunk_0034_frag_01,P001_chunk_0034,E. coli B0013-080C,,,,,,,,,,,0.88,1,0,0,0,1,0,no_structure_drop
+P001,P001_raw_cluster_036,2,1,P001_chunk_0036_frag_00;P001_chunk_0036_frag_01,P001_chunk_0036,"E. coli strains 090B1, 090B2, 090B3",,shaking flask fermentation,"25°C, 30°C, 34°C, 37°C, 40°C, 42°C, 45°C, 50°C",,up to 14 h,,,,,,0.925,1,0,1,0,2,0,no_structure_drop
+P001,P001_raw_cluster_037,1,1,P001_chunk_0038_frag_00,P001_chunk_0038,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_038,25,16,P001_chunk_0023_frag_00;P001_chunk_0025_frag_00;P001_chunk_0026_frag_00;P001_chunk_0026_frag_01;P001_chunk_0026_frag_02;P001_chunk_0027_frag_00;P001_chunk_0029_frag_00;P001_chunk_0029_frag_01;P001_chunk_0029_frag_02;P001_chunk_0029_frag_03;P001_chunk_0030_frag_00;P001_chunk_0031_frag_00;P001_chunk_0032_frag_00;P001_chunk_0035_frag_00;P001_chunk_0035_frag_01;P001_chunk_0035_frag_02;P001_chunk_0037_frag_00;P001_chunk_0039_frag_00;P001_chunk_0040_frag_00;P001_chunk_0041_frag_00;P001_chunk_0041_frag_01;P001_chunk_0043_frag_00;P001_chunk_0044_frag_00;P001_chunk_0044_frag_01;P001_chunk_0045_frag_00,P001_chunk_0023;P001_chunk_0025;P001_chunk_0026;P001_chunk_0027;P001_chunk_0029;P001_chunk_0030;P001_chunk_0031;P001_chunk_0032;P001_chunk_0035;P001_chunk_0037;P001_chunk_0039;P001_chunk_0040;P001_chunk_0041;P001_chunk_0043;P001_chunk_0044;P001_chunk_0045,B0013-090B1; B0013-090B2; B0013-090B3; B0013-070; B0013-080C,modified M9 medium with 5 g/l glucose; additional 30 g/l glucose added,flask fermentation; first shaking culture then stationary anaerobic fermentation,25-50°C; max growth at 30-34°C (B0013-090B1) and 37°C (B0013-090B2/B0013-090B3); growth inhibition >42°C,4.9 ± 0.3,grown while shaking at 200 rpm for 7 h; 25-liter bioreactor,L-lactate 0.00 ± 0.00 g/L; D-lactate 27.27 ± 1.06 g/L,"46% (w/w, based on total supplied glucose)",6.77 g/L/h; overall and oxygen-limited volumetric productivity improved up to 74.5% and 95.7% vs 37°C,>99.9% L-lactate for B0013-090B1/B2/B3; nearly no L-lactate for B0013-070/B0013-080C,600 ml fresh inoculum prepared by preculturing cells in LB medium,0.9168,1,1,1,1,10,1,no_structure_keep
+P001,P001_raw_cluster_039,1,1,P001_chunk_0042_frag_00,P001_chunk_0042,,,,,,,,,,,,0.92,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_040,1,1,P001_chunk_0046_frag_00,P001_chunk_0046,,,,,,,,,,,,0.98,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_041,1,1,P001_chunk_0047_frag_00,P001_chunk_0047,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_042,1,1,P001_chunk_0048_frag_00,P001_chunk_0048,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_043,1,1,P001_chunk_0049_frag_00,P001_chunk_0049,,,,,,,,,,,,0.99,0,0,0,0,0,0,no_structure_drop
+P001,P001_raw_cluster_044,1,1,P001_chunk_0050_frag_00,P001_chunk_0050,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_001,1,1,P002_chunk_0000_frag_00,P002_chunk_0000,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_002,1,1,P002_chunk_0001_frag_00,P002_chunk_0001,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_003,1,1,P002_chunk_0002_frag_00,P002_chunk_0002,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_004,1,1,P002_chunk_0003_frag_00,P002_chunk_0003,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_005,1,1,P002_chunk_0004_frag_00,P002_chunk_0004,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_006,1,1,P002_chunk_0005_frag_00,P002_chunk_0005,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_007,1,1,P002_chunk_0006_frag_00,P002_chunk_0006,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_008,1,1,P002_chunk_0007_frag_00,P002_chunk_0007,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_009,1,1,P002_chunk_0008_frag_00,P002_chunk_0008,,,,,,,,,,,,0.96,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_010,1,1,P002_chunk_0009_frag_00,P002_chunk_0009,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_011,1,1,P002_chunk_0010_frag_00,P002_chunk_0010,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_012,1,1,P002_chunk_0011_frag_00,P002_chunk_0011,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_013,1,1,P002_chunk_0012_frag_00,P002_chunk_0012,,,,,,,,,,,,0.89,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_014,1,1,P002_chunk_0013_frag_00,P002_chunk_0013,,,,,,,,,,,,0.97,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_015,1,1,P002_chunk_0014_frag_00,P002_chunk_0014,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_016,1,1,P002_chunk_0015_frag_00,P002_chunk_0015,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_017,1,1,P002_chunk_0016_frag_00,P002_chunk_0016,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_018,1,1,P002_chunk_0017_frag_00,P002_chunk_0017,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_019,1,1,P002_chunk_0018_frag_00,P002_chunk_0018,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_020,1,1,P002_chunk_0019_frag_00,P002_chunk_0019,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_021,1,1,P002_chunk_0020_frag_00,P002_chunk_0020,several FLAB,fructose,,,,,,,,,,0.82,1,1,0,0,1,0,no_structure_drop
+P002,P002_raw_cluster_022,1,1,P002_chunk_0021_frag_00,P002_chunk_0021,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_023,1,1,P002_chunk_0022_frag_00,P002_chunk_0022,,,,,,,,,,,,0.96,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_024,1,1,P002_chunk_0023_frag_00,P002_chunk_0023,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_025,1,1,P002_chunk_0024_frag_00,P002_chunk_0024,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_026,1,1,P002_chunk_0025_frag_00,P002_chunk_0025,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_027,1,1,P002_chunk_0026_frag_00,P002_chunk_0026,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_028,1,1,P002_chunk_0027_frag_00,P002_chunk_0027,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_029,1,1,P002_chunk_0028_frag_00,P002_chunk_0028,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_030,1,1,P002_chunk_0029_frag_00,P002_chunk_0029,,,,,,,,,,,,0.95,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_031,1,1,P002_chunk_0030_frag_00,P002_chunk_0030,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_032,1,1,P002_chunk_0031_frag_00,P002_chunk_0031,,fructose,,,,,,,,,,0.88,0,1,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_033,1,1,P002_chunk_0032_frag_00,P002_chunk_0032,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_034,1,1,P002_chunk_0033_frag_00,P002_chunk_0033,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_035,1,1,P002_chunk_0034_frag_00,P002_chunk_0034,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_036,1,1,P002_chunk_0035_frag_00,P002_chunk_0035,Rhizopus oryzae NBRC 5378,Glucose,,,,,16.6,,,,,0.94,1,1,0,1,1,1,no_structure_keep
+P002,P002_raw_cluster_037,1,1,P002_chunk_0035_frag_01,P002_chunk_0035,Rhizopus oryzae NRRL 395,Underutilised cull potatoes and glucose,,,,,140,,2.8–3,,,0.95,1,1,0,1,1,1,no_structure_keep
+P002,P002_raw_cluster_038,1,1,P002_chunk_0035_frag_02,P002_chunk_0035,Rhizopus oryzae AS3.819,Glucose,,,,,103.7,,2.16,,,0.95,1,1,0,1,1,1,no_structure_keep
+P002,P002_raw_cluster_039,1,1,P002_chunk_0035_frag_03,P002_chunk_0035,Rhizopus oryzae NBRC 5384,Glucose,,,,,145,,1.42,,,0.95,1,1,0,1,1,1,no_structure_keep
+P002,P002_raw_cluster_040,1,1,P002_chunk_0035_frag_04,P002_chunk_0035,Aspergillus niger SL-09,Jerusalem artichoke flour,,,,,120.5,,,,,0.9,1,1,0,1,1,1,no_structure_keep
+P002,P002_raw_cluster_041,1,1,P002_chunk_0036_frag_00,P002_chunk_0036,Rhizopus oryzae NRRL 395,Cull potato,,,,,33.5,,,,,0.95,1,1,0,1,1,1,no_structure_keep
+P002,P002_raw_cluster_042,1,1,P002_chunk_0036_frag_01,P002_chunk_0036,Rhizopus oryzae NRRL 395,Glucose,,,,,173,,,,,0.96,1,1,0,1,1,1,no_structure_keep
+P002,P002_raw_cluster_043,1,1,P002_chunk_0037_frag_00,P002_chunk_0037,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_044,1,1,P002_chunk_0038_frag_00,P002_chunk_0038,Saccharomyces cerevisiae,LA,,,,,,,,,,0.94,1,1,0,0,1,0,no_structure_drop
+P002,P002_raw_cluster_045,1,1,P002_chunk_0039_frag_00,P002_chunk_0039,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_046,1,1,P002_chunk_0040_frag_00,P002_chunk_0040,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_047,1,1,P002_chunk_0041_frag_00,P002_chunk_0041,,,,,,,,,,,,0.92,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_048,1,1,P002_chunk_0042_frag_00,P002_chunk_0042,,,,,,,,,,,,0.91,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_049,1,1,P002_chunk_0043_frag_00,P002_chunk_0043,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_050,6,4,P002_chunk_0044_frag_00;P002_chunk_0047_frag_00;P002_chunk_0050_frag_00;P002_chunk_0050_frag_01;P002_chunk_0050_frag_02;P002_chunk_0054_frag_00,P002_chunk_0044;P002_chunk_0047;P002_chunk_0050;P002_chunk_0054,Bacillus coagulans DSM ID 14–300,MRS medium supplemented with 1% MSG but without sugar,Batch fermentation,,,1,"2.34 (d-LA), 1.88 (l-LA)",0.87 g/g,1.7 g/(L/h),,"Purchased from Probi AB, Lund, Sweden",0.86,1,1,1,1,6,1,no_structure_keep
+P002,P002_raw_cluster_051,1,1,P002_chunk_0045_frag_00,P002_chunk_0045,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_052,1,1,P002_chunk_0046_frag_00,P002_chunk_0046,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_053,1,1,P002_chunk_0048_frag_00,P002_chunk_0048,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_054,1,1,P002_chunk_0049_frag_00,P002_chunk_0049,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_055,1,1,P002_chunk_0051_frag_00,P002_chunk_0051,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_056,1,1,P002_chunk_0052_frag_00,P002_chunk_0052,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_057,1,1,P002_chunk_0053_frag_00,P002_chunk_0053,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_058,1,1,P002_chunk_0055_frag_00,P002_chunk_0055,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_059,1,1,P002_chunk_0056_frag_00,P002_chunk_0056,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_060,1,1,P002_chunk_0057_frag_00,P002_chunk_0057,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_061,1,1,P002_chunk_0058_frag_00,P002_chunk_0058,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_062,1,1,P002_chunk_0059_frag_00,P002_chunk_0059,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_063,1,1,P002_chunk_0060_frag_00,P002_chunk_0060,Lactobacillus delbrueckii ssp. delbrueckii,Orange peel waste hydrolysates,Simultaneous saccharification and fermentation,,,,80.64 g/L,0.87 g/g,6.72 g/(L/h),,,0.98,1,1,1,1,1,1,no_structure_keep
+P002,P002_raw_cluster_064,1,1,P002_chunk_0061_frag_00,P002_chunk_0061,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_065,1,1,P002_chunk_0062_frag_00,P002_chunk_0062,Lactobacillus pentosus ATCC 8041,Glucose,Batch fermentation,,,,2.213,0.9386 g/g,,I,,0.95,1,1,1,1,1,1,no_structure_keep
+P002,P002_raw_cluster_066,1,1,P002_chunk_0062_frag_01,P002_chunk_0062,Lactobacillus pentosus ATCC 8041,Fructose,Batch fermentation,,,,2.426,0.966 g/g,,I,,0.95,1,1,1,1,1,1,no_structure_keep
+P002,P002_raw_cluster_067,1,1,P002_chunk_0062_frag_02,P002_chunk_0062,Lactobacillus pentosus ATCC 8041,Glucose with optimised nitrogen source,Batch fermentation,,,,906.0,0.836 g/g,,I,,0.94,1,1,1,1,1,1,no_structure_keep
+P002,P002_raw_cluster_068,1,1,P002_chunk_0063_frag_00,P002_chunk_0063,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_069,1,1,P002_chunk_0064_frag_00,P002_chunk_0064,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_070,1,1,P002_chunk_0065_frag_00,P002_chunk_0065,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_071,1,1,P002_chunk_0066_frag_00,P002_chunk_0066,,,,,,,,,,,,0.19,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_072,1,1,P002_chunk_0067_frag_00,P002_chunk_0067,,,,,,,,,,,,0.29,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_073,1,1,P002_chunk_0068_frag_00,P002_chunk_0068,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_074,2,2,P002_chunk_0069_frag_00;P002_chunk_0075_frag_00,P002_chunk_0069;P002_chunk_0075,Lactobacillus paracasei,Alfalfa green juices,solid state fermentation,,,116–160,1.05–4.70,,,,,0.44,1,1,1,1,1,1,no_structure_keep
+P002,P002_raw_cluster_075,1,1,P002_chunk_0070_frag_00,P002_chunk_0070,,,,,,,,,,,,0.23,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_076,1,1,P002_chunk_0071_frag_00,P002_chunk_0071,,,,,,,,,,,,0.32,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_077,1,1,P002_chunk_0072_frag_00,P002_chunk_0072,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_078,1,1,P002_chunk_0073_frag_00,P002_chunk_0073,weillus rhamno- / s coagulans G09F5-27,cheese whey and corn steep liquor; alfalfa green juices,pulse-fed batch fermentation; fed-batch fermentation,,,,143.7; 157.22; 98.8,103,,,,0.41,1,1,1,1,1,1,no_structure_keep
+P002,P002_raw_cluster_079,1,1,P002_chunk_0074_frag_00,P002_chunk_0074,Pediococcus acidilactici MUNDNII QU 25 / BP-965,,,,,,,,,,,0.86,1,0,0,0,1,0,no_structure_drop
+P002,P002_raw_cluster_080,1,1,P002_chunk_0074_frag_01,P002_chunk_0074,Bacillus rhamnosus,yam tuber starch,batch fermentation,,,,157.22,,,,,0.72,1,1,1,1,1,1,no_structure_keep
+P002,P002_raw_cluster_081,1,1,P002_chunk_0074_frag_02,P002_chunk_0074,Clostridium coagulans,alfalfa green juices,fed-batch fermentation,,,,98.8,,,,,0.7,1,1,1,1,1,1,no_structure_keep
+P002,P002_raw_cluster_082,1,1,P002_chunk_0076_frag_00,P002_chunk_0076,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_083,1,1,P002_chunk_0077_frag_00,P002_chunk_0077,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_084,1,1,P002_chunk_0078_frag_00,P002_chunk_0078,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_085,1,1,P002_chunk_0079_frag_00,P002_chunk_0079,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_086,1,1,P002_chunk_0080_frag_00,P002_chunk_0080,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_087,1,1,P002_chunk_0081_frag_00,P002_chunk_0081,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_088,1,1,P002_chunk_0082_frag_00,P002_chunk_0082,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_089,1,1,P002_chunk_0083_frag_00,P002_chunk_0083,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_090,1,1,P002_chunk_0084_frag_00,P002_chunk_0084,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_091,1,1,P002_chunk_0085_frag_00,P002_chunk_0085,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P002,P002_raw_cluster_092,1,1,P002_chunk_0086_frag_00,P002_chunk_0086,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P003,P003_raw_cluster_001,1,1,P003_chunk_0000_frag_00,P003_chunk_0000,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P003,P003_raw_cluster_002,3,3,P003_chunk_0001_frag_00;P003_chunk_0006_frag_01;P003_chunk_0007_frag_00,P003_chunk_0001;P003_chunk_0006;P003_chunk_0007,Rhizopus oryzae RL6041,liquefied corn starch,shake-flask,36 C,,3 d; 9 h; 36 h,133-136 g/L,88%-91%,3.75 g/L-h,L (+)-lactic acid,10^/mL; 2 mL inocula,0.97,1,1,1,1,1,1,no_structure_keep
+P003,P003_raw_cluster_003,1,1,P003_chunk_0002_frag_00,P003_chunk_0002,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P003,P003_raw_cluster_004,1,1,P003_chunk_0003_frag_00,P003_chunk_0003,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P003,P003_raw_cluster_005,1,1,P003_chunk_0004_frag_00,P003_chunk_0004,RL6041,,,,,,,,,,,0.78,1,0,0,0,1,0,no_structure_drop
+P003,P003_raw_cluster_006,1,1,P003_chunk_0005_frag_00,P003_chunk_0005,Rhizopus oryzae RE3303 and RL6041,"3 X PDA medium; glucose 6.0%, potato extract 60%, CaCOg 1.0%, agar 2.0%",,,,,,,,,,0.98,1,1,0,0,1,0,no_structure_drop
+P003,P003_raw_cluster_007,1,1,P003_chunk_0006_frag_00,P003_chunk_0006,,,,,,,,,,,,0.95,0,0,0,0,0,0,no_structure_drop
+P003,P003_raw_cluster_008,1,1,P003_chunk_0006_frag_02,P003_chunk_0006,,liquefied corn starch or powder,,,,,,,,,,0.98,0,1,0,0,0,0,no_structure_drop
+P003,P003_raw_cluster_009,1,1,P003_chunk_0009_frag_01,P003_chunk_0009,,,,,,,,,,,,0.89,0,0,0,0,0,0,no_structure_drop
+P003,P003_raw_cluster_010,1,1,P003_chunk_0010_frag_00,P003_chunk_0010,original strain; mutant strain RL6041,,plate screening and flask fermentation,36°C,,36 h,,,,,,0.93,1,0,1,0,1,0,no_structure_drop
+P003,P003_raw_cluster_011,9,7,P003_chunk_0008_frag_00;P003_chunk_0009_frag_00;P003_chunk_0011_frag_00;P003_chunk_0012_frag_00;P003_chunk_0012_frag_01;P003_chunk_0013_frag_00;P003_chunk_0013_frag_01;P003_chunk_0014_frag_00;P003_chunk_0015_frag_00,P003_chunk_0008;P003_chunk_0009;P003_chunk_0011;P003_chunk_0012;P003_chunk_0013;P003_chunk_0014;P003_chunk_0015,R. oryzae RL6041,spore suspension on sterilized Petri dish; colonies screened for L(+)-lactic acid production,250 mL flask containing 50 mL of fermentation medium,36° C,2.5,seed age 3~6 h; highest at 6 h; fermentation 36 h,135.42 g/L,concentration-dependent increase; significant increase at CaCO3 concentrations higher than 6%,,L (+)-lactic acid,100 μL spore suspension (2.5 × 10^? spores/mL),0.8967,1,1,1,1,1,1,no_structure_keep
+P003,P003_raw_cluster_012,13,13,P003_chunk_0016_frag_00;P003_chunk_0017_frag_00;P003_chunk_0019_frag_00;P003_chunk_0021_frag_00;P003_chunk_0022_frag_00;P003_chunk_0023_frag_00;P003_chunk_0025_frag_00;P003_chunk_0026_frag_00;P003_chunk_0027_frag_00;P003_chunk_0028_frag_00;P003_chunk_0029_frag_00;P003_chunk_0030_frag_00;P003_chunk_0032_frag_00,P003_chunk_0016;P003_chunk_0017;P003_chunk_0019;P003_chunk_0021;P003_chunk_0022;P003_chunk_0023;P003_chunk_0025;P003_chunk_0026;P003_chunk_0027;P003_chunk_0028;P003_chunk_0029;P003_chunk_0030;P003_chunk_0032,R. oryzae RL6041,glucose (substrate concentration evaluated; optimal at 150 g/L),orthogonal test / nutrition optimization,36-38°C (optimum 38°C),6.3,6h seed cultivation; 36h fermentation,123.486-151.182,high yield; yield based on total carbohydrate consumption corresponds to that produced by lactic acid bacteria,,L (+)-lactic acid,50 mL seed medium; seed culture at 36°C for 6h at 200rpm,0.9031,1,1,1,1,2,1,no_structure_keep
+P003,P003_raw_cluster_013,1,1,P003_chunk_0018_frag_00,P003_chunk_0018,RL6041,,,,,,,,,,,0.73,1,0,0,0,1,0,no_structure_drop
+P003,P003_raw_cluster_014,1,1,P003_chunk_0020_frag_00,P003_chunk_0020,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P003,P003_raw_cluster_015,1,1,P003_chunk_0024_frag_00,P003_chunk_0024,RL6041,,,,,,,,,,,0.86,1,0,0,0,1,0,no_structure_drop
+P003,P003_raw_cluster_016,1,1,P003_chunk_0031_frag_00,P003_chunk_0031,,,,,,,,,,,,0.93,0,0,0,0,0,0,no_structure_drop
+P003,P003_raw_cluster_017,1,1,P003_chunk_0033_frag_00,P003_chunk_0033,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P004,P004_raw_cluster_001,1,1,P004_chunk_0001_frag_00,P004_chunk_0001,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P004,P004_raw_cluster_002,4,4,P004_chunk_0000_frag_00;P004_chunk_0002_frag_00;P004_chunk_0008_frag_00;P004_chunk_0010_frag_00,P004_chunk_0000;P004_chunk_0002;P004_chunk_0008;P004_chunk_0010,Rhizopus oryzae NRRL 395,sugar-cane bagasse impregnated with a nutrient solution containing glucose and CaCO3,solid-state fermentation; submerged and solid-state cultures compared,60°C; 110°C,7.5,24 h,137.0 g/l (solid-state); 93.8 g/l (liquid culture),about 77%,1.43 g/l per hour (solid medium); 1.38 g/l per hour (liquid medium),L(+)-lactic acid,20 ml inoculum,0.96,1,1,1,1,2,1,no_structure_keep
+P004,P004_raw_cluster_003,1,1,P004_chunk_0003_frag_00,P004_chunk_0003,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P004,P004_raw_cluster_004,1,1,P004_chunk_0004_frag_00,P004_chunk_0004,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P004,P004_raw_cluster_005,1,1,P004_chunk_0005_frag_00,P004_chunk_0005,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P004,P004_raw_cluster_006,1,1,P004_chunk_0006_frag_00,P004_chunk_0006,R. oryzae NRRL 395,,,,,,,,,,,0.98,1,0,0,0,1,0,no_structure_drop
+P004,P004_raw_cluster_007,1,1,P004_chunk_0007_frag_00,P004_chunk_0007,,PDA medium,petri dishes,28°C,,8 days,,,,,,0.96,0,1,1,0,0,0,no_structure_drop
+P004,P004_raw_cluster_008,2,1,P004_chunk_0014_frag_00;P004_chunk_0014_frag_01,P004_chunk_0014,,,solid fermentation,,,,,,,,,0.75,0,0,1,0,0,0,no_structure_drop
+P004,P004_raw_cluster_009,1,1,P004_chunk_0015_frag_00,P004_chunk_0015,,,,,,,,,,,,0.96,0,0,0,0,0,0,no_structure_drop
+P004,P004_raw_cluster_010,1,1,P004_chunk_0016_frag_00,P004_chunk_0016,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P004,P004_raw_cluster_011,19,12,P004_chunk_0009_frag_00;P004_chunk_0011_frag_00;P004_chunk_0012_frag_00;P004_chunk_0013_frag_00;P004_chunk_0015_frag_01;P004_chunk_0017_frag_00;P004_chunk_0018_frag_00;P004_chunk_0018_frag_01;P004_chunk_0019_frag_00;P004_chunk_0019_frag_01;P004_chunk_0020_frag_00;P004_chunk_0020_frag_01;P004_chunk_0021_frag_00;P004_chunk_0021_frag_01;P004_chunk_0021_frag_02;P004_chunk_0022_frag_00;P004_chunk_0022_frag_01;P004_chunk_0022_frag_02;P004_chunk_0023_frag_00,P004_chunk_0009;P004_chunk_0011;P004_chunk_0012;P004_chunk_0013;P004_chunk_0015;P004_chunk_0017;P004_chunk_0018;P004_chunk_0019;P004_chunk_0020;P004_chunk_0021;P004_chunk_0022;P004_chunk_0023,Rhizopus oryzae NRRL 395,glucose medium,Solid-state fermentation (column),110°C,initial 6.96; final 4.80,24 h; 48 h,L(+)-lactic acid 93.80 g/l; fumaric acid 1.27 g/l; ethanol 1.65 g/l,0.74,L(+)-lactic acid and fumaric acid productivities maximal during first 24 h,L(+)-lactic acid,10% previously prepared starter culture; 6% CaCO3,0.9326,1,1,1,1,2,1,no_structure_keep
+P005,P005_raw_cluster_001,10,8,P005_chunk_0000_frag_00;P005_chunk_0002_frag_00;P005_chunk_0003_frag_00;P005_chunk_0004_frag_01;P005_chunk_0005_frag_00;P005_chunk_0007_frag_00;P005_chunk_0009_frag_00;P005_chunk_0009_frag_01;P005_chunk_0009_frag_02;P005_chunk_0010_frag_00,P005_chunk_0000;P005_chunk_0002;P005_chunk_0003;P005_chunk_0004;P005_chunk_0005;P005_chunk_0007;P005_chunk_0009;P005_chunk_0010,Bacillus cereus JCM 2152; Bacillus coagulans JCM 2257; Bacillus subtilis JCM 1465; Bacillus thuringiensis subsp. kurstaki ATCC 33679; strain SHO-1,simple media of Polypepton made from soybeans and glucose,anaerobic and aerobic culture,60°C; 30°C,culture gradually fell,with increasing fermentation time,lactic acid quantified by HPLC,97.6%,,optical purity of L-lactic acid determined by HPLC,,0.9,1,1,1,1,6,1,no_structure_keep
+P005,P005_raw_cluster_002,1,1,P005_chunk_0001_frag_00,P005_chunk_0001,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P005,P005_raw_cluster_003,1,1,P005_chunk_0004_frag_00,P005_chunk_0004,,,anaerobic and aerobic (shaking at 120 rpm),33°C,,8 h seed culture,,,,,0.1 ml seed culture into 10 ml media,0.93,0,0,1,0,0,0,no_structure_drop
+P005,P005_raw_cluster_004,1,1,P005_chunk_0006_frag_00,P005_chunk_0006,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P005,P005_raw_cluster_005,1,1,P005_chunk_0008_frag_00,P005_chunk_0008,,,,,,,,,,,,0.97,0,0,0,0,0,0,no_structure_drop
+P005,P005_raw_cluster_006,1,1,P005_chunk_0011_frag_00,P005_chunk_0011,,,anaerobic cultivation,33OC,,20 h,,,,,,0.93,0,0,1,0,0,0,no_structure_drop
+P005,P005_raw_cluster_007,1,1,P005_chunk_0011_frag_01,P005_chunk_0011,,,aerobic cultivation,33OC,,20 h,,,,,,0.93,0,0,1,0,0,0,no_structure_drop
+P005,P005_raw_cluster_008,1,1,P005_chunk_0012_frag_00,P005_chunk_0012,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P005,P005_raw_cluster_009,1,1,P005_chunk_0013_frag_00,P005_chunk_0013,,glucose-Polypeptone S medium,,,,,lactic acid concentration,,,optical purity,,0.62,0,1,0,1,0,1,no_structure_keep
+P005,P005_raw_cluster_010,1,1,P005_chunk_0014_frag_00,P005_chunk_0014,Bacillus sp.,,,,,,,,,,,0.42,1,0,0,0,1,0,no_structure_drop
+P005,P005_raw_cluster_011,1,1,P005_chunk_0015_frag_00,P005_chunk_0015,SHO-1,,,,,,,,,,,0.55,1,0,0,0,1,0,no_structure_drop
+P005,P005_raw_cluster_012,1,1,P005_chunk_0016_frag_00,P005_chunk_0016,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P005,P005_raw_cluster_013,1,1,P005_chunk_0017_frag_00,P005_chunk_0017,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P005,P005_raw_cluster_014,1,1,P005_chunk_0018_frag_00,P005_chunk_0018,Bacillus thuringiensis,,,,,,,,,,,0.87,1,0,0,0,1,0,no_structure_drop
+P006,P006_raw_cluster_001,1,1,P006_chunk_0000_frag_00,P006_chunk_0000,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_002,3,3,P006_chunk_0001_frag_00;P006_chunk_0006_frag_00;P006_chunk_0007_frag_00,P006_chunk_0001;P006_chunk_0006;P006_chunk_0007,Escherichia coli B strain SZ194,glucose or sucrose,simple anaerobic fermentations,37 °C,7.5,72 h,over 1 M,approached the theoretical maximum,specific and volumetric productivities equivalent to those in Luria broth,95% chiral purity of D-lactate,,0.8733,1,1,1,1,2,1,no_structure_keep
+P006,P006_raw_cluster_003,1,1,P006_chunk_0002_frag_00,P006_chunk_0002,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_004,1,1,P006_chunk_0003_frag_00,P006_chunk_0003,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_005,1,1,P006_chunk_0004_frag_00,P006_chunk_0004,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_006,1,1,P006_chunk_0005_frag_00,P006_chunk_0005,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_007,1,1,P006_chunk_0008_frag_00,P006_chunk_0008,E. coli,,,,,,,,,,,0.94,1,0,0,0,1,0,no_structure_drop
+P006,P006_raw_cluster_008,1,1,P006_chunk_0009_frag_00,P006_chunk_0009,SZ132,,,,,,,,,,,0.95,1,0,0,0,1,0,no_structure_drop
+P006,P006_raw_cluster_009,1,1,P006_chunk_0010_frag_00,P006_chunk_0010,SZ136,10% sucrose,,,,,,,,,,0.88,1,1,0,0,1,0,no_structure_drop
+P006,P006_raw_cluster_010,1,1,P006_chunk_0010_frag_01,P006_chunk_0010,SZ162,,,,,,,,,,,0.93,1,0,0,0,1,0,no_structure_drop
+P006,P006_raw_cluster_011,1,1,P006_chunk_0010_frag_02,P006_chunk_0010,SZ186,,,,,,,,,,,0.94,1,0,0,0,1,0,no_structure_drop
+P006,P006_raw_cluster_012,1,1,P006_chunk_0010_frag_03,P006_chunk_0010,SZ194,10% glucose,,,,,,,,,,0.89,1,1,0,0,1,0,no_structure_drop
+P006,P006_raw_cluster_013,1,1,P006_chunk_0011_frag_00,P006_chunk_0011,,,,,,,,,,,,0.83,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_014,1,1,P006_chunk_0011_frag_01,P006_chunk_0011,,,,,,,,,,,,0.77,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_015,1,1,P006_chunk_0011_frag_02,P006_chunk_0011,,,,,,,,,,,,0.77,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_016,1,1,P006_chunk_0011_frag_03,P006_chunk_0011,,,,,,,,,,,,0.77,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_017,1,1,P006_chunk_0012_frag_01,P006_chunk_0012,,12% (w/v) glucose,fed-batch,,,24 h; 48 h,,,,,,0.92,0,1,1,0,0,0,no_structure_drop
+P006,P006_raw_cluster_018,1,1,P006_chunk_0014_frag_00,P006_chunk_0014,,,,,,end of fermentation,,,,,,0.88,0,0,1,0,0,0,no_structure_drop
+P006,P006_raw_cluster_019,32,19,P006_chunk_0012_frag_00;P006_chunk_0013_frag_00;P006_chunk_0015_frag_00;P006_chunk_0016_frag_00;P006_chunk_0017_frag_00;P006_chunk_0017_frag_01;P006_chunk_0018_frag_00;P006_chunk_0019_frag_00;P006_chunk_0020_frag_00;P006_chunk_0020_frag_01;P006_chunk_0020_frag_02;P006_chunk_0020_frag_03;P006_chunk_0021_frag_00;P006_chunk_0021_frag_01;P006_chunk_0021_frag_02;P006_chunk_0021_frag_03;P006_chunk_0021_frag_04;P006_chunk_0021_frag_05;P006_chunk_0022_frag_00;P006_chunk_0023_frag_00;P006_chunk_0025_frag_00;P006_chunk_0025_frag_01;P006_chunk_0025_frag_02;P006_chunk_0026_frag_00;P006_chunk_0028_frag_00;P006_chunk_0029_frag_00;P006_chunk_0030_frag_00;P006_chunk_0031_frag_00;P006_chunk_0031_frag_01;P006_chunk_0032_frag_00;P006_chunk_0035_frag_00;P006_chunk_0035_frag_01,P006_chunk_0012;P006_chunk_0013;P006_chunk_0015;P006_chunk_0016;P006_chunk_0017;P006_chunk_0018;P006_chunk_0019;P006_chunk_0020;P006_chunk_0021;P006_chunk_0022;P006_chunk_0023;P006_chunk_0025;P006_chunk_0026;P006_chunk_0028;P006_chunk_0029;P006_chunk_0030;P006_chunk_0031;P006_chunk_0032;P006_chunk_0035,SZ132; SZ136,10% (w/v) sugar (glucose or sucrose),mineral salts medium with or without betaine,35 °C,7.5; 8.0,initial rounds of selection; last enrichment,3-fold higher lactate titer in SZ136 vs SZ132,reduced lactate yield based on metabolized sugar,little effect on lactate production,greater than 95% D-lactate,initial density of 33 mg cell dry wt l^-1,0.9338,1,1,1,1,7,1,no_structure_keep
+P006,P006_raw_cluster_020,1,1,P006_chunk_0024_frag_00,P006_chunk_0024,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_021,1,1,P006_chunk_0027_frag_00,P006_chunk_0027,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_022,1,1,P006_chunk_0033_frag_00,P006_chunk_0033,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_023,1,1,P006_chunk_0034_frag_00,P006_chunk_0034,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P006,P006_raw_cluster_024,1,1,P006_chunk_0036_frag_00,P006_chunk_0036,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P007,P007_raw_cluster_001,4,4,P007_chunk_0000_frag_00;P007_chunk_0006_frag_00;P007_chunk_0007_frag_01;P007_chunk_0009_frag_00,P007_chunk_0000;P007_chunk_0006;P007_chunk_0007;P007_chunk_0009,Enterococcus mundtii QU 25,cellobiose,15 ml screw-cap tubes with 9 ml mMRS medium,30°C,7.0,24 h,,,,99.9%,10% overnight culture grown in mMRS cellobiose (1%),0.925,1,1,1,1,1,1,no_structure_keep
+P007,P007_raw_cluster_002,1,1,P007_chunk_0001_frag_00,P007_chunk_0001,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P007,P007_raw_cluster_003,1,1,P007_chunk_0002_frag_00,P007_chunk_0002,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P007,P007_raw_cluster_004,1,1,P007_chunk_0003_frag_00,P007_chunk_0003,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P007,P007_raw_cluster_005,1,1,P007_chunk_0004_frag_00,P007_chunk_0004,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P007,P007_raw_cluster_006,1,1,P007_chunk_0005_frag_00,P007_chunk_0005,,cellobiose / cellulose,,,,,,,,,,0.96,0,1,0,0,0,0,no_structure_drop
+P007,P007_raw_cluster_007,1,1,P007_chunk_0007_frag_00,P007_chunk_0007,,glucose; cellobiose,"mMRS medium for cell growth, inoculum preparation and fermentation",,7.0,,,,,,,0.92,0,1,1,0,0,0,no_structure_drop
+P007,P007_raw_cluster_008,1,1,P007_chunk_0008_frag_00,P007_chunk_0008,,environmental samples; cellobiose-enriched mMRS broth; CM cellobiose agar with CaCO3,anaerobic enrichment and plating,30°C,,3–7 days,,,,,5 g sample in 100 ml 0.85% NaCl; 10 ml suspension into 100 ml broth,0.97,0,1,1,0,0,0,no_structure_drop
+P007,P007_raw_cluster_009,1,1,P007_chunk_0010_frag_00,P007_chunk_0010,,,,"94°C, 50°C, 72°C",,30 s; 30 s; 90 s,,,,,,0.82,0,0,1,0,0,0,no_structure_drop
+P007,P007_raw_cluster_010,1,1,P007_chunk_0011_frag_00,P007_chunk_0011,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P007,P007_raw_cluster_011,1,1,P007_chunk_0012_frag_00,P007_chunk_0012,,,,,,,,,,measured using a BF-5 biosensor,,0.95,0,0,0,1,0,0,no_structure_drop
+P007,P007_raw_cluster_012,1,1,P007_chunk_0014_frag_00,P007_chunk_0014,,,,,,,,,,,,0.98,0,0,0,0,0,0,no_structure_drop
+P007,P007_raw_cluster_013,1,1,P007_chunk_0016_frag_01,P007_chunk_0016,,mMRS supplemented with desired sugar concentrations,jar fermentor,,,samples withdrawn at desired intervals,,,,,,0.91,0,1,1,0,0,0,no_structure_drop
+P007,P007_raw_cluster_014,1,1,P007_chunk_0017_frag_01,P007_chunk_0017,,"mMRS cellobiose (2%); glucose/cellobiose mixture (1:1, w/w) at 10, 15 or 20 g/l each",fermentor-type fermentations; controlled pH at 7.0,"30°C, 37°C, 43°C, 45°C, 47°C, 50°C",7.0,,,,,,10%,0.93,0,1,1,0,0,0,no_structure_drop
+P007,P007_raw_cluster_015,22,18,P007_chunk_0013_frag_00;P007_chunk_0015_frag_00;P007_chunk_0016_frag_00;P007_chunk_0017_frag_00;P007_chunk_0018_frag_00;P007_chunk_0019_frag_00;P007_chunk_0020_frag_00;P007_chunk_0021_frag_00;P007_chunk_0023_frag_00;P007_chunk_0024_frag_00;P007_chunk_0025_frag_00;P007_chunk_0027_frag_00;P007_chunk_0028_frag_00;P007_chunk_0029_frag_00;P007_chunk_0030_frag_00;P007_chunk_0030_frag_01;P007_chunk_0030_frag_02;P007_chunk_0030_frag_03;P007_chunk_0030_frag_04;P007_chunk_0031_frag_00;P007_chunk_0032_frag_00;P007_chunk_0033_frag_00,P007_chunk_0013;P007_chunk_0015;P007_chunk_0016;P007_chunk_0017;P007_chunk_0018;P007_chunk_0019;P007_chunk_0020;P007_chunk_0021;P007_chunk_0023;P007_chunk_0024;P007_chunk_0025;P007_chunk_0027;P007_chunk_0028;P007_chunk_0029;P007_chunk_0030;P007_chunk_0031;P007_chunk_0032;P007_chunk_0033,Enterococcus mundtii QU 25,glucose/cellobiose mixture (10 g/l each); cellobiose 20 g/l in the condition statement,fermentor-type fermentations; pH controlled with 5 M NaOH using automatic pH controller,30°C to 50°C; optimum 43°C,"No control, 5.5, 6.0, 6.5, 7.0",21 h growth plateau; 60 h max lactic acid; stationary phase about 12–16 h,maximum L-lactic acid concentration increased with increasing cellobiose concentration up to 119 g/l from 151 g/l cellobiose,0.657 g/g; 0.875 g/g; 0.840 g/g; 0.866 g/g,0.47 g/l/h; 0.82 g/l/h; 1.48 g/l/h; 1.81 g/l/h,L-lactic acid,10% inoculum derived from culture grown on same medium supplemented with 1% sugar,0.9473,1,1,1,1,3,1,no_structure_keep
+P007,P007_raw_cluster_016,1,1,P007_chunk_0022_frag_00,P007_chunk_0022,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P007,P007_raw_cluster_017,1,1,P007_chunk_0026_frag_00,P007_chunk_0026,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_001,1,1,P008_chunk_0000_frag_00,P008_chunk_0000,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_002,1,1,P008_chunk_0001_frag_00,P008_chunk_0001,,food waste,dark fermentation,37 °C,6,,LA 12.87 g/L; VFAs 26.17 g/L,0.09 g/g-TS,1.29 g/L day,,indigenous microbiota,0.97,0,1,1,1,0,1,no_structure_keep
+P008,P008_raw_cluster_003,1,1,P008_chunk_0002_frag_00,P008_chunk_0002,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_004,1,1,P008_chunk_0003_frag_00,P008_chunk_0003,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_005,1,1,P008_chunk_0004_frag_00,P008_chunk_0004,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_006,1,1,P008_chunk_0005_frag_00,P008_chunk_0005,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_007,1,1,P008_chunk_0006_frag_00,P008_chunk_0006,,food waste,,,,,low LA yield,high yield of VFAs,,,,0.84,0,1,0,1,0,1,no_structure_keep
+P008,P008_raw_cluster_008,1,1,P008_chunk_0007_frag_00,P008_chunk_0007,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_009,1,1,P008_chunk_0008_frag_00,P008_chunk_0008,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_010,1,1,P008_chunk_0009_frag_00,P008_chunk_0009,,"cooked rice, potato peel, corncob waste",batch fermentation,,,,,,,,,0.94,0,1,1,0,0,0,no_structure_drop
+P008,P008_raw_cluster_011,1,1,P008_chunk_0010_frag_00,P008_chunk_0010,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_012,1,1,P008_chunk_0011_frag_00,P008_chunk_0011,,,,,,,,,,,,0.98,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_013,1,1,P008_chunk_0012_frag_00,P008_chunk_0012,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_014,1,1,P008_chunk_0013_frag_00,P008_chunk_0013,,synthetic food waste,without sterilization,,,,,,,,indigenous microbiota population existing on the substrates,0.78,0,1,1,0,0,0,no_structure_drop
+P008,P008_raw_cluster_015,3,3,P008_chunk_0014_frag_00;P008_chunk_0015_frag_00;P008_chunk_0020_frag_00,P008_chunk_0014;P008_chunk_0015;P008_chunk_0020,,"synthetic food waste (cooked rice, potato peel waste, corncob waste)",centrifuge tubes as reactor,37 °C,"4, 6, 8",10 days,LA produced (g/L),,,,,0.9633,0,1,1,1,0,1,no_structure_keep
+P008,P008_raw_cluster_016,3,3,P008_chunk_0016_frag_00;P008_chunk_0017_frag_00;P008_chunk_0021_frag_00,P008_chunk_0016;P008_chunk_0017;P008_chunk_0021,,food waste,batch-mode dark fermentation,105 °C,opening pH 5,72 h; 10 days,,,,,,0.9267,0,1,1,0,0,0,no_structure_drop
+P008,P008_raw_cluster_017,1,1,P008_chunk_0018_frag_00,P008_chunk_0018,,Synthetic FW,,,,,,,,,,0.92,0,1,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_018,1,1,P008_chunk_0019_frag_00,P008_chunk_0019,,synthetic food waste,,,,,,,,,,0.72,0,1,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_019,1,1,P008_chunk_0022_frag_00,P008_chunk_0022,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_020,1,1,P008_chunk_0023_frag_00,P008_chunk_0023,,,,,coded factor A,,,,,,,0.92,0,0,1,0,0,0,no_structure_drop
+P008,P008_raw_cluster_021,1,1,P008_chunk_0024_frag_00,P008_chunk_0024,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_022,1,1,P008_chunk_0025_frag_00,P008_chunk_0025,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_023,1,1,P008_chunk_0026_frag_00,P008_chunk_0026,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_024,1,1,P008_chunk_0027_frag_00,P008_chunk_0027,,,,65 °C,,,,,,,,0.92,0,0,1,0,0,0,no_structure_drop
+P008,P008_raw_cluster_025,1,1,P008_chunk_0030_frag_00,P008_chunk_0030,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_026,13,9,P008_chunk_0028_frag_00;P008_chunk_0029_frag_00;P008_chunk_0029_frag_01;P008_chunk_0031_frag_00;P008_chunk_0032_frag_00;P008_chunk_0032_frag_01;P008_chunk_0033_frag_00;P008_chunk_0033_frag_01;P008_chunk_0033_frag_02;P008_chunk_0037_frag_00;P008_chunk_0038_frag_00;P008_chunk_0041_frag_00;P008_chunk_0043_frag_00,P008_chunk_0028;P008_chunk_0029;P008_chunk_0031;P008_chunk_0032;P008_chunk_0033;P008_chunk_0037;P008_chunk_0038;P008_chunk_0041;P008_chunk_0043,,food waste,batch-mode dark fermentation,mesophilic,optimal pH value (mentioned but not specified in chunk),72 h,total VFA 26.17 g/L; LA 12.87 g/L; formic acid 0.38 g/L; succinic acid 4.30 g/L; acetic acid 2.66 g/L; propionic acid 4.42 g/L; isobutyric acid 0.01 g/L; butyric acid 0.08 g/L; isovaleric acid 0.07 g/L,0.07 to 0.17 g/g-TS,,,,0.8869,0,1,1,1,0,1,no_structure_keep
+P008,P008_raw_cluster_027,1,1,P008_chunk_0034_frag_00,P008_chunk_0034,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_028,1,1,P008_chunk_0035_frag_00,P008_chunk_0035,,"TS content 10%, 15%, 20%",,mesophilic condition,,,,0.06 to 0.09 g/g-TS; 0.03 g/g-TS at 20% TS,0.49 to 1.28 g/L day; 1.17 g/L day at 20% TS,,,0.93,0,1,1,1,0,1,no_structure_keep
+P008,P008_raw_cluster_029,1,1,P008_chunk_0036_frag_00,P008_chunk_0036,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_030,1,1,P008_chunk_0039_frag_00,P008_chunk_0039,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_031,1,1,P008_chunk_0040_frag_00,P008_chunk_0040,,,,,,,,,,,,0.94,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_032,1,1,P008_chunk_0042_frag_00,P008_chunk_0042,,TS content 150 g-TS/L,,,,,,,,,,0.9,0,1,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_033,1,1,P008_chunk_0044_frag_00,P008_chunk_0044,,,,,,,,,,,,0.94,0,0,0,0,0,0,no_structure_drop
+P008,P008_raw_cluster_034,1,1,P008_chunk_0045_frag_00,P008_chunk_0045,,TS,,,6,,11.57 g/L,,,,,0.86,0,1,1,1,0,1,no_structure_keep
+P008,P008_raw_cluster_035,1,1,P008_chunk_0046_frag_00,P008_chunk_0046,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_001,1,1,P009_chunk_0000_frag_00,P009_chunk_0000,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_002,1,1,P009_chunk_0001_frag_00,P009_chunk_0001,Lactobacillus rhamnosus ATCC 9595,"potato flour, corn steep liquor, calcium carbonate",CCRD optimization of fermentation medium,,,0 to 72 h,183.8 g/L,94.2%,2.553 g/L.h,96.1%,,0.98,1,1,1,1,1,1,no_structure_keep
+P009,P009_raw_cluster_003,1,1,P009_chunk_0002_frag_00,P009_chunk_0002,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_004,1,1,P009_chunk_0003_frag_00,P009_chunk_0003,,,,,,,,,,,,0.98,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_005,1,1,P009_chunk_0004_frag_00,P009_chunk_0004,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_006,1,1,P009_chunk_0005_frag_00,P009_chunk_0005,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_007,1,1,P009_chunk_0006_frag_00,P009_chunk_0006,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_008,1,1,P009_chunk_0007_frag_00,P009_chunk_0007,,potato starch,,,,,,,,,,0.95,0,1,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_009,1,1,P009_chunk_0008_frag_00,P009_chunk_0008,Lactobacillus rhamnosus ATCC 9595,"potatoes, CSL, calcium carbonate",fermentation medium optimization,,,,,,,,,0.95,1,1,1,0,1,0,no_structure_drop
+P009,P009_raw_cluster_010,1,1,P009_chunk_0009_frag_00,P009_chunk_0009,,"Potatoes (Solanum tuberosum ssp. tuberosum, Agata cultivar)",,,,,,,,,,0.92,0,1,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_011,1,1,P009_chunk_0009_frag_01,P009_chunk_0009,,Corn steep liquor (CSL),,,,,,,,,,0.9,0,1,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_012,1,1,P009_chunk_0012_frag_00,P009_chunk_0012,,MRS broth,,37 ºC,,24 h,,,,,,0.92,0,1,1,0,0,0,no_structure_drop
+P009,P009_raw_cluster_013,1,1,P009_chunk_0013_frag_00,P009_chunk_0013,,"glycerol, bacteriological peptone, yeast extract, NaCl, distilled water",,121 °C,7.2 to 7.4,15 min,,,,,,0.95,0,1,1,0,0,0,no_structure_drop
+P009,P009_raw_cluster_014,1,1,P009_chunk_0015_frag_00,P009_chunk_0015,,"PF (carbon source), CSL (nitrogen source), CaCO3",,37 °C,,"0, 12, 24, 48 ...",,,,,,0.96,0,1,1,0,0,0,no_structure_drop
+P009,P009_raw_cluster_015,1,1,P009_chunk_0016_frag_00,P009_chunk_0016,,,,37 °C,,"0, 24, 48 and 72 h",,,,,,0.88,0,0,1,0,0,0,no_structure_drop
+P009,P009_raw_cluster_016,1,1,P009_chunk_0018_frag_00,P009_chunk_0018,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_017,1,1,P009_chunk_0019_frag_00,P009_chunk_0019,,PF; hydrolysate,,,,,,,,,,0.91,0,1,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_018,1,1,P009_chunk_0019_frag_01,P009_chunk_0019,,starch,,,,,,,,,,0.77,0,1,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_019,1,1,P009_chunk_0020_frag_00,P009_chunk_0020,,mash/must,flasks sealed with cotton; without stirring,37 ºC,,72 h,,,,,added after the must was cold,0.92,0,1,1,0,0,0,no_structure_drop
+P009,P009_raw_cluster_020,1,1,P009_chunk_0021_frag_00,P009_chunk_0021,,potato fermentation medium,batch fermentation,37 ºC,,,,,,,1% (v/v),0.95,0,1,1,0,0,0,no_structure_drop
+P009,P009_raw_cluster_021,14,12,P009_chunk_0010_frag_00;P009_chunk_0011_frag_00;P009_chunk_0014_frag_00;P009_chunk_0016_frag_01;P009_chunk_0017_frag_00;P009_chunk_0022_frag_00;P009_chunk_0022_frag_01;P009_chunk_0027_frag_00;P009_chunk_0028_frag_00;P009_chunk_0033_frag_00;P009_chunk_0034_frag_00;P009_chunk_0034_frag_01;P009_chunk_0037_frag_00;P009_chunk_0039_frag_00,P009_chunk_0010;P009_chunk_0011;P009_chunk_0014;P009_chunk_0016;P009_chunk_0017;P009_chunk_0022;P009_chunk_0027;P009_chunk_0028;P009_chunk_0033;P009_chunk_0034;P009_chunk_0037;P009_chunk_0039,L. rhamnosus ATCC 9595,"180 g/L PF, 40 g/L CSL, 55 g/L CaCO3",seed culture / inoculum preparation,37 °C,,"0, 12, 24, 48, 72 h",predicted concentration of LA compared with experimental data,97.49%,LA productivity,L (+)-LA confirmed with 98% confidence,1 mL stock culture into 10 mL sterile MRS broth; 10% (v/v) seed culture into 50 mL MRS broth; 1% (v/v) inoculum into 300 mL fermentation medium; 10^7 CFU/mL at start,0.9114,1,1,1,1,2,1,no_structure_keep
+P009,P009_raw_cluster_022,1,1,P009_chunk_0023_frag_00,P009_chunk_0023,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_023,1,1,P009_chunk_0024_frag_00,P009_chunk_0024,,"potatoes, PF, CSL",,,,,,,,,,0.92,0,1,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_024,1,1,P009_chunk_0026_frag_00,P009_chunk_0026,,,,,,,,,,,,0.96,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_025,1,1,P009_chunk_0029_frag_00,P009_chunk_0029,,"potato cv. Agata, PF, CSL",,,,,,,,,,0.92,0,1,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_026,17,13,P009_chunk_0025_frag_00;P009_chunk_0030_frag_00;P009_chunk_0036_frag_00;P009_chunk_0041_frag_00;P009_chunk_0042_frag_00;P009_chunk_0047_frag_00;P009_chunk_0049_frag_00;P009_chunk_0049_frag_01;P009_chunk_0049_frag_02;P009_chunk_0051_frag_00;P009_chunk_0051_frag_01;P009_chunk_0051_frag_02;P009_chunk_0052_frag_00;P009_chunk_0054_frag_00;P009_chunk_0057_frag_00;P009_chunk_0058_frag_00;P009_chunk_0059_frag_00,P009_chunk_0025;P009_chunk_0030;P009_chunk_0036;P009_chunk_0041;P009_chunk_0042;P009_chunk_0047;P009_chunk_0049;P009_chunk_0051;P009_chunk_0052;P009_chunk_0054;P009_chunk_0057;P009_chunk_0058;P009_chunk_0059,Lactobacillus rhamnosus ATCC 9595,"potato flour, calcium carbonate",response surface/fermentation medium optimization,,evolution of pH during fermentation,up to 24 h,LA concentration,high yields above 90%; yield ranged above 90% in the majority of treatments,2.506 g/L.h,L (+)-LA,1.7x10^7 CFU/mL to 5.0x10^7 CFU/mL,0.8588,1,1,1,1,2,1,no_structure_keep
+P009,P009_raw_cluster_027,1,1,P009_chunk_0031_frag_00,P009_chunk_0031,,PF,,,,,,,,,,0.95,0,1,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_028,1,1,P009_chunk_0031_frag_01,P009_chunk_0031,,potatoes,,,,,,,,,,0.98,0,1,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_029,1,1,P009_chunk_0032_frag_00,P009_chunk_0032,PF,,,,,,,,,,,0.92,1,0,0,0,1,0,no_structure_drop
+P009,P009_raw_cluster_030,1,1,P009_chunk_0032_frag_01,P009_chunk_0032,,CSL,,,4-5,,,,,,,0.86,0,1,1,0,0,0,no_structure_drop
+P009,P009_raw_cluster_031,1,1,P009_chunk_0035_frag_00,P009_chunk_0035,,,,,,,,,,,,0.71,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_032,1,1,P009_chunk_0038_frag_00,P009_chunk_0038,,,,,,,LA mean/intercept 113.960 g/L,,,,,0.9,0,0,0,1,0,0,no_structure_drop
+P009,P009_raw_cluster_033,1,1,P009_chunk_0040_frag_00,P009_chunk_0040,,,,,,,,,,,,0.73,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_034,1,1,P009_chunk_0043_frag_00,P009_chunk_0043,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_035,1,1,P009_chunk_0044_frag_00,P009_chunk_0044,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_036,1,1,P009_chunk_0045_frag_00,P009_chunk_0045,,,,,started at 6-7; final pH 4.20-4.85,72 h,,,,,,0.89,0,0,1,0,0,0,no_structure_drop
+P009,P009_raw_cluster_037,1,1,P009_chunk_0046_frag_00,P009_chunk_0046,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_038,1,1,P009_chunk_0048_frag_00,P009_chunk_0048,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_039,1,1,P009_chunk_0050_frag_00,P009_chunk_0050,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_040,1,1,P009_chunk_0053_frag_00,P009_chunk_0053,,,,,,,,,,,,0.94,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_041,1,1,P009_chunk_0055_frag_00,P009_chunk_0055,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_042,1,1,P009_chunk_0056_frag_00,P009_chunk_0056,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_043,1,1,P009_chunk_0060_frag_00,P009_chunk_0060,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P009,P009_raw_cluster_044,1,1,P009_chunk_0061_frag_00,P009_chunk_0061,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P010,P010_raw_cluster_001,33,26,P0010_chunk_0000_frag_00;P0010_chunk_0004_frag_00;P0010_chunk_0004_frag_01;P0010_chunk_0005_frag_00;P0010_chunk_0006_frag_00;P0010_chunk_0007_frag_00;P0010_chunk_0008_frag_00;P0010_chunk_0009_frag_00;P0010_chunk_0010_frag_00;P0010_chunk_0010_frag_01;P0010_chunk_0010_frag_02;P0010_chunk_0011_frag_00;P0010_chunk_0012_frag_00;P0010_chunk_0013_frag_00;P0010_chunk_0015_frag_00;P0010_chunk_0016_frag_00;P0010_chunk_0016_frag_01;P0010_chunk_0017_frag_00;P0010_chunk_0018_frag_00;P0010_chunk_0019_frag_00;P0010_chunk_0020_frag_00;P0010_chunk_0021_frag_00;P0010_chunk_0023_frag_00;P0010_chunk_0023_frag_01;P0010_chunk_0023_frag_02;P0010_chunk_0023_frag_03;P0010_chunk_0024_frag_00;P0010_chunk_0025_frag_00;P0010_chunk_0026_frag_00;P0010_chunk_0027_frag_00;P0010_chunk_0028_frag_00;P0010_chunk_0029_frag_00;P0010_chunk_0030_frag_00,P0010_chunk_0000;P0010_chunk_0004;P0010_chunk_0005;P0010_chunk_0006;P0010_chunk_0007;P0010_chunk_0008;P0010_chunk_0009;P0010_chunk_0010;P0010_chunk_0011;P0010_chunk_0012;P0010_chunk_0013;P0010_chunk_0015;P0010_chunk_0016;P0010_chunk_0017;P0010_chunk_0018;P0010_chunk_0019;P0010_chunk_0020;P0010_chunk_0021;P0010_chunk_0023;P0010_chunk_0024;P0010_chunk_0025;P0010_chunk_0026;P0010_chunk_0027;P0010_chunk_0028;P0010_chunk_0029;P0010_chunk_0030,Escherichia coli HBUT-D15,"NBS broth with 4% glucose, 2% calcium carbonate, 15% calcium lactate",screw-cap tube culture; serial transfer adaptive evolution,35 °C,6.8,seed cultures incubated 12 h; fermentation terminated when no base was needed to maintain pH,36 g/L lactate; 13 g/L lactate; 156 g/L total lactate; 135 g/L accumulated lactate,lactate yield based on glucose metabolized was similar for both strains,maximal 5.25 g L^-1 h^-1; average 4.29 g L^-1 h^-1,OD600nm ~1.5,approximately 20 fresh colonies from NBS plates into four 1 L flasks each containing 400 mL medium,0.923,1,1,1,1,9,1,no_structure_keep
+P010,P010_raw_cluster_002,1,1,P0010_chunk_0001_frag_00,P0010_chunk_0001,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P010,P010_raw_cluster_003,1,1,P0010_chunk_0002_frag_00,P0010_chunk_0002,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P010,P010_raw_cluster_004,1,1,P0010_chunk_0003_frag_00,P0010_chunk_0003,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P010,P010_raw_cluster_005,2,1,P0010_chunk_0011_frag_01;P0010_chunk_0011_frag_02,P0010_chunk_0011,,industrial grade glucose,fed-batch,,,when the glucose concentration in the fermenter fell below 10 g L-1,,,,,,0.92,0,1,1,0,0,0,no_structure_drop
+P010,P010_raw_cluster_006,1,1,P0010_chunk_0014_frag_00,P0010_chunk_0014,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P010,P010_raw_cluster_007,1,1,P0010_chunk_0022_frag_00,P0010_chunk_0022,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop
+P010,P010_raw_cluster_008,1,1,P0010_chunk_0031_frag_00,P0010_chunk_0031,,,,,,early fermentation; 24 h,,,,,,0.95,0,0,1,0,0,0,no_structure_drop
+P010,P010_raw_cluster_009,1,1,P0010_chunk_0032_frag_00,P0010_chunk_0032,,,,,,,,,,,,0.0,0,0,0,0,0,0,no_structure_drop

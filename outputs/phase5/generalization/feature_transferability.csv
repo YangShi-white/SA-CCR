@@ -1,0 +1,5 @@
+feature_group,num_features,mean_f1,std_f1,transferability_score
+structural,6,0.0,0.0,0.0
+entity,4,0.0,0.0,0.0
+semantic,7,0.0,0.0,0.0
+confidence,3,0.0,0.0,0.0

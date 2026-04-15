@@ -1,0 +1,4 @@
+﻿method,n_gold_events,n_pred_events,strict_f1,relaxed_f1,closure_rate,over_merge_rate,under_merge_rate,strict_f1_ci_low,strict_f1_ci_high,relaxed_f1_ci_low,relaxed_f1_ci_high,closure_rate_ci_low,closure_rate_ci_high
+main_saccr,22,28,0.3408,0.6852,0.672,0.1667,0.1333,,,,,,
+ab_wo_conflict,22,58,0.2011,0.3717,0.5901,0.0926,0.0333,,,,,,
+ab_no_keep_filter,22,389,0.0613,0.107,0.7611,0.0251,0.2417,,,,,,

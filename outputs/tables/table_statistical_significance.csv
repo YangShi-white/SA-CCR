@@ -1,0 +1,16 @@
+﻿target_method,baseline_method,metric,opt_direction,n_papers,sa_mean,baseline_mean,mean_delta_for_improvement,median_delta_for_improvement,ci95_low,ci95_high,p_one_sided_improvement,p_two_sided,cohens_d,win_rate,tie_rate,loss_rate
+sa_ccr,chunk_local,strict_f1,higher_better,10,0.4035,0.1112,0.2922,0.35,0.1647,0.4127,0.0045,0.0086,1.386,0.8,0.2,0.0
+sa_ccr,heuristic_merge,strict_f1,higher_better,10,0.4035,0.2037,0.1998,0.2583,0.0729,0.3248,0.0159,0.0319,0.9317,0.6,0.2,0.2
+sa_ccr,no_structure,strict_f1,higher_better,10,0.4035,0.0,0.4035,0.4722,0.2524,0.536,0.0045,0.0086,1.6681,0.8,0.2,0.0
+sa_ccr,chunk_local,relaxed_f1,higher_better,10,0.6552,0.1431,0.5122,0.5417,0.2881,0.7206,0.0039,0.0078,1.3933,0.8,0.1,0.1
+sa_ccr,heuristic_merge,relaxed_f1,higher_better,10,0.6552,0.4049,0.2503,0.3056,0.0289,0.4521,0.0338,0.0658,0.6897,0.8,0.0,0.2
+sa_ccr,no_structure,relaxed_f1,higher_better,10,0.6552,0.1067,0.5486,0.55,0.3752,0.7186,0.0022,0.0042,1.8781,0.9,0.1,0.0
+sa_ccr,chunk_local,closure_rate,higher_better,10,0.7119,0.6312,0.0808,0.0834,-0.1142,0.2459,0.2192,0.4349,0.2641,0.5,0.4,0.1
+sa_ccr,heuristic_merge,closure_rate,higher_better,10,0.7119,0.7619,-0.05,-0.0238,-0.2488,0.1485,0.6823,0.6529,-0.1485,0.3,0.2,0.5
+sa_ccr,no_structure,closure_rate,higher_better,10,0.7119,0.2699,0.442,0.5382,0.2802,0.5956,0.0013,0.0022,1.6471,1.0,0.0,0.0
+sa_ccr,chunk_local,over_merge_rate,lower_better,10,0.1833,0.0773,-0.106,0.0,-0.2518,0.0125,0.9373,0.2524,-0.4766,0.1,0.6,0.3
+sa_ccr,heuristic_merge,over_merge_rate,lower_better,10,0.1833,0.0825,-0.1008,0.0,-0.2717,0.0342,0.9373,0.2524,-0.3883,0.1,0.6,0.3
+sa_ccr,no_structure,over_merge_rate,lower_better,10,0.1833,0.2833,0.1,0.0,-0.1,0.35,0.3769,0.7479,0.2535,0.2,0.7,0.1
+sa_ccr,chunk_local,under_merge_rate,lower_better,10,0.1333,0.5,0.3667,0.1666,0.1333,0.6333,0.0317,0.0631,0.8549,0.5,0.5,0.0
+sa_ccr,heuristic_merge,under_merge_rate,lower_better,10,0.1333,0.15,0.0167,0.0,-0.25,0.2167,0.4995,1.0,0.0413,0.3,0.6,0.1
+sa_ccr,no_structure,under_merge_rate,lower_better,10,0.1333,0.0333,-0.1,0.0,-0.3,0.0,1.0,1.0,-0.3162,0.0,0.9,0.1

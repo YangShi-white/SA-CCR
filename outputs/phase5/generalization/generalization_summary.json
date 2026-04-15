@@ -1,0 +1,41 @@
+{
+  "leave_one_out": {
+    "mean_f1": 0.014705882352941176,
+    "std_f1": 0.041594516540385144,
+    "mean_auc": 0.9096988437266469,
+    "std_auc": 0.0646492765334174,
+    "num_papers": 8
+  },
+  "feature_transferability": {
+    "best_group": "structural",
+    "best_score": 0.0,
+    "ranking": [
+      {
+        "feature_group": "structural",
+        "transferability_score": 0.0
+      },
+      {
+        "feature_group": "entity",
+        "transferability_score": 0.0
+      },
+      {
+        "feature_group": "semantic",
+        "transferability_score": 0.0
+      },
+      {
+        "feature_group": "confidence",
+        "transferability_score": 0.0
+      }
+    ]
+  },
+  "domain_adaptation": {
+    "zero_shot_f1": 0.0,
+    "few_shot_improvement": 0.9310344827586207,
+    "samples_needed_for_90pct": "TBD"
+  },
+  "conclusions": [
+    "Method achieves 0.015 F1 in leave-one-out setting",
+    "Structural features show highest transferability (0.000)",
+    "Zero-shot transfer achieves 0.000 F1 on new papers"
+  ]
+}
